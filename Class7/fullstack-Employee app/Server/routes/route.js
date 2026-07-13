@@ -4,10 +4,13 @@ import { createUser, deleteUser, getUser, updateUser } from "../controller/userL
 
 const route=express.Router()
 
-route.post("/createuser", createUser)
-route.get("/getuser",getUser)
-route.put("/updateuser/:userid",updateUser)
-route.delete("/deleteuser/:userid",deleteUser)
+// route.post("/createuser", createUser)
+// route.get("/getuser",getUser)
+// route.put("/updateuser/:userid",updateUser)
+// route.delete("/deleteuser/:userid",deleteUser)
+
+route.post("/signup", createUser)
+
 
 
 

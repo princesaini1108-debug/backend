@@ -9,8 +9,12 @@ const user = new mongoose.Schema({
         type: String,
         require: true,
     },
-    empId: {
-        type: Number,
+    // empId: {
+    //     type: Number,
+    //     require: true,
+    // },
+    password: {
+        type: String,
         require: true,
     }
 })
